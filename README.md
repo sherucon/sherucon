@@ -1,107 +1,63 @@
-<!-- ╔══════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                    SHERUCON TERMINAL v1.0                       ║ -->
-<!-- ║          github.com/sherucon — Establishing connection...       ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════╝ -->
+<h1 align="center">Shreyansh Singh</h1>
 
 <p align="center">
-  <img src="header.svg" alt="SHERUCON TERMINAL — STATUS: ONLINE" width="850"/>
-</p>
-
-<!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
-
-<p align="center">
-  <a href="https://github.com/sherucon">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1000&pause=100&color=00FF41&background=0A0E1400&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=130&lines=%24+whoami;Builder.+Breaker.+Fixer.;Making+AI+agents+transparent+%40+paraNOyar;Trust+should+be+earned%2C+not+assumed." alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- ═══════════════════ DASHBOARD GRID ═══════════════════ -->
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<!-- ▌ ACTIVE MISSIONS PANEL -->
-
-<p align="center">
-  <img src="missions.svg" alt="Active Missions" width="420"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<!-- <img src="https://github-stats-extended.vercel.app/api?username=sherucon&show_icons=true&hide_border=true&bg_color=0a0e14&title_color=00ff41&text_color=00ff41&icon_color=00ff41&ring_color=00ff41&border_color=00ff41&include_all_commits=true&count_private=true" alt="GitHub Stats" width="400"/> -->
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sherucon&layout=compact&hide_border=true&bg_color=0a0e14&title_color=00ff41&text_color=00ff41&border_color=00ff41&langs_count=8" alt="Top Languages" width="400"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sherucon&hide_border=true&background=0a0e14&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakNum=00ff41&sideNums=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&dates=00ff4180" alt="GitHub Streak" width="400"/>
-
-</td>
-</tr>
-</table>
-
-
-
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
-
-<!-- <h2>
-  <img src="https://img.shields.io/badge/▌_Quick_Access_—_Tech_Stack-00ff41?style=flat-square&labelColor=0a0e14&color=0a0e14" alt=""/>
-</h2> -->
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,typescript,react,nextjs,html,css,git,github&theme=dark&perline=8" alt="Languages & Frameworks"/>
-  </a>
+  Product engineer in Faridabad, India.<br>
+  I figure out what’s next, then build it, from the first “what if” to the thing you use.
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,blender,figma,matlab,cpp,vscode,linux&theme=dark&perline=8" alt="Tools & Hardware"/>
-  </a>
+  <a href="https://sherucon.me">Website</a> ·
+  <a href="mailto:sh3rucon@proton.me">Email</a> ·
+  <a href="https://www.linkedin.com/in/sherucon/">LinkedIn</a> ·
+  <a href="https://x.com/sherucon">X</a> ·
+  <a href="https://medium.com/@singhshreyansh288">Medium</a>
 </p>
 
-<p align="center">
+## Now
 
-<!-- Domain badges -->
+### Toll
 
-<img src="https://img.shields.io/badge/AI_Safety-00ff41?style=for-the-badge&labelColor=0a0e14&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGZmNDEiIHN0cm9rZS13aWR0aD0iMiI+PHBhdGggZD0iTTEyIDJMMyA3djVjMCA1LjU1IDMuODQgMTAuNzQgOSAxMiA1LjE2LTEuMjYgOS02LjQ1IDktMTJWN2wtOS01eiIvPjwvc3ZnPg==&logoColor=00ff41" alt="AI Safety" />
-<img src="https://img.shields.io/badge/Explainable_AI-00ff41?style=for-the-badge&labelColor=0a0e14&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGZmNDEiIHN0cm9rZS13aWR0aD0iMiI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMTZ2LTQiLz48cGF0aCBkPSJNMTIgOGguMDEiLz48L3N2Zz4=&logoColor=00ff41" alt="Explainable AI"/>
-<img src="https://img.shields.io/badge/Machine_Learning-00ff41?style=for-the-badge&labelColor=0a0e14&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGZmNDEiIHN0cm9rZS13aWR0aD0iMiI+PHBhdGggZD0iTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIweiIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8+PHBhdGggZD0iTTEyIDJhMTUgMTUgMCAwIDEgNCAxMCAxNSAxNSAwIDAgMS00IDEwIi8+PHBhdGggZD0iTTEyIDJhMTUgMTUgMCAwIDAtNCAxMCAxNSAxNSAwIDAgMCA0IDEwIi8+PC9zdmc+&logoColor=00ff41" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Hardware-00ff41?style=for-the-badge&labelColor=0a0e14&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGZmNDEiIHN0cm9rZS13aWR0aD0iMiI+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Ik05IDloNnY2SDl6Ii8+PHBhdGggZD0iTTkgMXYzIi8+PHBhdGggZD0iTTE1IDF2MyIvPjxwYXRoIGQ9Ik05IDIwdjMiLz48cGF0aCBkPSJNMTUgMjB2MyIvPjxwYXRoIGQ9Ik0yMCA5aDN2Nk0xIDloM3Y2Ii8+PC9zdmc+&logoColor=00ff41" alt="Hardware"/>
+A quiet home for builders, writers, and creators to share their life’s work. No public metrics or algorithmic feeds. Portfolios designed for people, not algorithms, so you know how someone thinks, not just what they did.
 
-</p>
+[Source](https://github.com/sherucon/toll) · TypeScript, Expo, Supabase, Prisma, Cloudflare R2
 
+## Selected work
 
+### paraNOyar
 
-<!-- ═══════════════════ CONNECT ═══════════════════ -->
+Informed consent for AI coding agents. It labels the risk and explains each terminal command in plain English before you approve it. Works across Claude Code, Codex, Cursor, and other agents.
 
-<!-- <h2>
-  <img src="https://img.shields.io/badge/▌_Connect-00ff41?style=flat-square&labelColor=0a0e14&color=0a0e14" alt=""/>
-</h2> -->
+[Website](https://paranoyar.sherucon.me) · [Source](https://github.com/sherucon/paraNOyar) · Agent skill, MIT
 
-<p align="center">
+### Verity
 
-<a href="mailto:sh3rucon@gmail.com">
-  <img src="https://img.shields.io/badge/Email-sh3rucon@gmail.com-00ff41?style=for-the-badge&labelColor=0a0e14&logo=gmail&logoColor=00ff41" alt="Email"/>
-</a>
-<a href="https://sherucon.vercel.app">
-  <img src="https://img.shields.io/badge/Website-sherucon-00ff41?style=for-the-badge&labelColor=0a0e14&logo=safari&logoColor=00ff41" alt="Website"/>
-</a>
-<a href="https://linkedin.com/in/sherucon">
-  <img src="https://img.shields.io/badge/LinkedIn-sherucon-00ff41?style=for-the-badge&labelColor=0a0e14&logo=linkedin&logoColor=00ff41" alt="LinkedIn"/>
-</a>
+AI legal analysis that stays local first. It reads legal PDFs, answers questions with citations from the source, and redacts sensitive entities before any request leaves your machine.
 
-</p>
+[Website](https://verity.sherucon.me) · [Source](https://github.com/sherucon/verity) · Next.js, TypeScript, OpenRouter, local embeddings
 
-<!-- ═══════════════════ FOOTER ═══════════════════ -->
+### Shard
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=12&duration=4000&pause=2000&color=00FF4160&background=0A0E1400&center=true&vCenter=true&repeat=true&width=500&height=30&lines=%5B1%3A19%3A59+AM%5D+Establishing+secure+connection...;Dashboard+module+loaded.+System+monitoring+active.;%3E+Back+to+main+menu...;%3E+Connection+terminated." alt="Footer typing" />
-</p>
+FitGirl repacks, ready to play on your Mac. A standalone macOS app built on Whisky that turns a local repack folder into a playable game in its own bottle, without running `setup.exe`.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sherucon&style=flat-square&color=00ff41&label=VISITORS" alt="Profile Views"/>
-</p>
+[Website](https://shard.sherucon.me) · [Source](https://github.com/sherucon/Shard) · Swift, WhiskyKit, Wine
 
-<!-- ═══════════════════ EOF ═══════════════════ -->
-<!-- "We're moving fast in a direction where trust is assumed, not earned. I'd like to work on fixing that." -->
+### Zoop
+
+Random chat for meeting someone new without profiles, feeds, or follower counts. Pairs people instantly for one-on-one conversations.
+
+[Open](https://zoopchat.vercel.app) · [Source](https://github.com/sherucon/zoop) · Expo, React Native, Firebase, Stream Chat
+
+## More work
+
+- **BrewLSD**: `brew ls`, but deluxe. A searchable Homebrew browser that shows what depends on a package before you uninstall anything. [Source](https://github.com/sherucon/brew-lsd)
+- **Potenad**: A notepad that encodes your note into its share link. No server, no account, no expiry. [Open](https://potenad.vercel.app) · [Source](https://github.com/sherucon/PoteNad)
+- **Noah White**: Archive redesign built around a spare editorial layout and image-led browsing. [Visit](https://noahwhite.xyz)
+
+## Writing
+
+- [Some Toilets sound like Bad UX](https://medium.com/@singhshreyansh288/some-toilets-sound-like-bad-ux-0267b8fbbbc5) · Dec 2026
+- [I Built a “Paranoid Mode” for AI Coding Agents](https://medium.com/@singhshreyansh288/i-built-a-paranoid-mode-for-ai-coding-agents-c215fd765e99) · May 2026
+
+---
+
+Outside of work, I’m either exploring new tech or out somewhere with a bit of altitude.
